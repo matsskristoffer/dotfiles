@@ -1,0 +1,6 @@
+require("config.options")
+--require("config.set")
+-- require("config.remap") 
+require("config.keys")
+require("config.lazy")
+--require("config.lsp")
